@@ -1,0 +1,13 @@
+interface:
+  display_name: 强军
+  short_description: 用 L4 任务式指挥带领 Agent 自主决策、独立反证，按实际收益验收
+  default_prompt: 请用 $qiangjun 接手这项任务，明确目标和底线，自主确定优先级与分工，发现我的判断有误就直说，用证据验收并判断何时收兵。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
