@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="447" viewBox="0 0 1000 447" role="img" aria-labelledby="title desc">
+  <title id="title">同一条产线，两种排法</title>
+  <desc id="desc">模拟订单。十点至十一点停机。甲先做 A，导致 B 到十二点才完工，晚两小时。乙八点先做 B，九点做 C，十一点至十三点做 A，三单准时。</desc>
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="13" height="13" patternTransform="rotate(36)">
+      <rect width="13" height="13" fill="#e7decc"/>
+      <path d="M0 0V13" stroke="#c8bda6" stroke-width="4"/>
+    </pattern>
+    <style>
+      text {font-family:"Source Han Sans CN","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill:#153b3c; font-weight:600}
+      .time text {font-family:Arial,sans-serif; font-size:25px; text-anchor:middle; font-weight:600}
+      .order text {font-family:Arial,sans-serif; font-size:36px; text-anchor:middle; fill:#fffaf0; font-weight:700}
+      .red {fill:#ad351e}
+      .label {font-size:27px; text-anchor:middle}
+      .a {fill:#163c40} .b {fill:#b83b21} .c {fill:#407263}
+    </style>
+  </defs>
+  <rect width="1000" height="447" fill="#faf2e1" rx="14"/>
+  <text x="39" y="57" font-size="34" font-weight="700">先做哪一单，能赶上交期？</text>
+  <text x="958" y="54" font-size="24" text-anchor="end">示例  /  单线排产</text>
+  <path d="M40 82H960" stroke="#c1b69d" stroke-width="2"/>
+  <!-- One hour spans 160 units. Each row uses the same clock and machine. -->
+  <g class="time">
+    <text x="140" y="130">08:00</text>
+    <text x="300" y="130">09:00</text>
+    <text class="red" x="460" y="130">10:00</text>
+    <text x="620" y="130">11:00</text>
+    <text x="780" y="130">12:00</text>
+    <text x="940" y="130">13:00</text>
+  </g>
+  <path d="M140 147V351M300 147V351M620 147V351M780 147V351M940 147V351" stroke="#bbb29e" stroke-dasharray="5 5" stroke-width="2"/>
+  <rect x="463" y="156" width="154" height="187" rx="7" fill="url(#hatch)"/>
+  <text class="label" x="540" y="259">停机</text>
+  <path d="M460 141V358" stroke="#b83b21" stroke-width="3.5" stroke-dasharray="7 5"/>
+  <g class="label">
+    <text x="75" y="204">甲</text>
+    <text x="75" y="315">乙</text>
+  </g>
+  <g transform="translate(0 156)">
+    <rect class="a" x="143" width="314" height="76" rx="7"/>
+    <rect class="b" x="623" width="154" height="76" rx="7"/>
+    <rect class="c" x="783" width="154" height="76" rx="7"/>
+    <g class="order"><text x="300" y="51">A</text><text x="700" y="51">B</text><text x="860" y="51">C</text></g>
+  </g>
+  <g transform="translate(0 267)">
+    <rect class="b" x="143" width="154" height="76" rx="7"/>
+    <rect class="c" x="303" width="154" height="76" rx="7"/>
+    <rect class="a" x="623" width="314" height="76" rx="7"/>
+    <g class="order"><text x="220" y="51">B</text><text x="380" y="51">C</text><text x="780" y="51">A</text></g>
+  </g>
+  <path d="M460 356l-8 12h16z" fill="#ad351e"/>
+  <text x="460" y="402" class="red label">B 的交期</text>
+  <text x="940" y="402" text-anchor="end" font-size="27">A、C 的交期</text>
+</svg>

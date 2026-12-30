@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="478" viewBox="0 0 1000 478" role="img" aria-labelledby="title desc">
+  <title id="title">分工和比方案，到底差在哪？</title>
+  <desc id="desc">Swarm It 把备料和停机窗口分开查，再合并成一份约束。Zerg It 让两人各排全部订单，按同一标准比较两份完整方案。</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#bd4027"/>
+    </marker>
+    <style>
+      text { font-family:"Source Han Sans CN","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill:#153b3c; font-weight:600 }
+      .mode { font-family:Arial,sans-serif; font-size:25px; font-weight:700; letter-spacing:1px; fill:#ac381f }
+      .head { font-size:32px; font-weight:700 }
+      .node { font-size:27px; text-anchor:middle }
+      .paper { fill:#fffaf0; stroke:#2d5854; stroke-width:2.5 }
+      .end { fill:#153b3c }
+      .light { fill:#fff9eb }
+      .route { fill:none; stroke:#bd4027; stroke-width:4; marker-end:url(#tip) }
+    </style>
+  </defs>
+  <rect width="1000" height="478" rx="14" fill="#faf2e1"/>
+  <path d="M35 239H965" stroke="#c1b69d" stroke-width="2" stroke-dasharray="5 6"/>
+  <g transform="translate(0 8)">
+    <text class="mode" x="40" y="48">SWARM IT</text>
+    <text class="head" x="223" y="50">分头查，合成一份结果</text>
+    <path class="route" d="M253 140H268C317 140 297 101 346 101H367"/>
+    <path class="route" d="M253 140H268C317 140 297 179 346 179H367"/>
+    <path class="route" d="M628 101H642C695 101 675 140 728 140H747"/>
+    <path d="M628 179H642C695 179 675 140 728 140" stroke="#bd4027" stroke-width="4" fill="none"/>
+    <rect class="paper" x="40" y="104" width="213" height="72" rx="9"/>
+    <rect class="paper" x="373" y="70" width="255" height="62" rx="9"/>
+    <rect class="paper" x="373" y="148" width="255" height="62" rx="9"/>
+    <rect class="end" x="752" y="104" width="208" height="72" rx="9"/>
+    <g class="node">
+      <text x="146" y="150">核对生产条件</text>
+      <text x="500" y="111">查物料库存</text>
+      <text x="500" y="189">查停机窗口</text>
+      <text class="light" x="856" y="150">合并约束</text>
+    </g>
+  </g>
+  <g transform="translate(0 244)">
+    <text class="mode" x="40" y="48">ZERG IT</text>
+    <text class="head" x="223" y="50">各做一版，用同一把尺子比</text>
+    <path class="route" d="M253 140H268C317 140 297 101 346 101H367"/>
+    <path class="route" d="M253 140H268C317 140 297 179 346 179H367"/>
+    <path class="route" d="M628 101H665C708 101 693 122 729 122H747"/>
+    <path class="route" d="M628 179H665C708 179 693 158 729 158H747"/>
+    <rect class="paper" x="40" y="104" width="213" height="72" rx="9"/>
+    <rect class="paper" x="373" y="70" width="255" height="62" rx="9"/>
+    <rect class="paper" x="373" y="148" width="255" height="62" rx="9"/>
+    <rect class="end" x="752" y="104" width="208" height="72" rx="9"/>
+    <g class="node">
+      <text x="146" y="150">同一批订单</text>
+      <text x="500" y="111">甲排全部订单</text>
+      <text x="500" y="189">乙排全部订单</text>
+      <text class="light" x="856" y="150">比较迟交数</text>
+    </g>
+  </g>
+</svg>
