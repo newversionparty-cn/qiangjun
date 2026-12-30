@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 391" width="1000" height="391" role="img" aria-labelledby="title detail">
+  <title id="title">强军的四条原则</title>
+  <desc id="detail">听党指挥，先定义怎样算赢。能打胜仗，自主决策与调兵。作风优良，验证净收益。实事求是，允许反驳指挥官。</desc>
+  <style>
+    .name {font: bold 52px "Source Han Serif CN","Songti SC","Noto Serif CJK SC","STSong",serif; letter-spacing:4px;fill:#173d3c}
+    .note {font: 500 31px "Source Han Sans CN","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill:#365651}
+    .seal {fill:none;stroke:#b33c24;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+    .index {fill:#a03b24;font: bold 23px Georgia,serif;text-anchor:middle;letter-spacing:2px}
+    .ink {fill:#b33c24;stroke:none}
+  </style>
+  <rect width="1000" height="391" rx="14" fill="#faf2e1"/>
+  <path d="M500 27V364M32 195.5H968" stroke="#c9bca1" stroke-width="1.8"/>
+  <path d="M500 185l10 10.5-10 10.5-10-10.5Z" fill="#b33c24"/>
+  <g transform="translate(98 80)" class="seal">
+    <circle r="39"/><path d="M0-46V-34M0 34V46M-46 0H-34M34 0H46"/>
+    <path d="M20-23L9 8-20 23-9-8Z" stroke-width="3"/>
+    <path class="ink" d="M20-23L9 8-9-8Z"/>
+  </g>
+  <g transform="translate(598 80)" class="seal">
+    <path d="M-46 32-23-2-9 16 12-18 46 32Z M-24 32-9 16M-1 3 11 9 21-4"/>
+    <path d="M12-17V-44"/><path class="ink" d="M12-45 44-37 12-27Z"/>
+  </g>
+  <g transform="translate(98 275)" class="seal">
+    <rect x="-34" y="-35" width="68" height="77" rx="6"/>
+    <rect x="-15" y="-43" width="30" height="15" rx="4" fill="#faf2e1"/>
+    <path d="M-19-9-12-2-1-15M7-9H19M-19 17-12 24-1 11M7 17H19"/>
+  </g>
+  <g transform="translate(598 275)" class="seal">
+    <circle cx="-8" cy="-8" r="32"/><path d="M15 15 39 39" stroke-width="10"/>
+    <path d="M-28 1-16-11-6-3 11-21"/><circle cx="-6" cy="-3" r="5" class="ink"/>
+  </g>
+  <g class="index"><text x="98" y="157">01</text><text x="598" y="157">02</text><text x="98" y="352">03</text><text x="598" y="352">04</text></g>
+  <g class="name"><text x="185" y="94">听党指挥</text><text x="685" y="94">能打胜仗</text><text x="185" y="289">作风优良</text><text x="685" y="289">实事求是</text></g>
+  <g class="note"><text x="185" y="148">先定义怎样算赢</text><text x="685" y="148">自主决策与调兵</text><text x="185" y="343">验证净收益</text><text x="685" y="343">允许反驳指挥官</text></g>
+</svg>
