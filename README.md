@@ -6,6 +6,8 @@
 
 强军是一套给 AI Agent 用的任务式指挥方法。你决定目标、底线和重大取舍，主 Agent 当总参谋长，负责选方法、调人手、查结果。哪怕你已经有了判断，它也得敢拿证据说“这件事办不到”。
 
+配套技能 [《参谋助手论》](https://github.com/newversionparty-cn/qiangjun/tree/main/skills/canmou) 负责会前备答、临场进谏和会后核对承诺。两者可以单用，也可以一起问「`$canmou $qiangjun` 帮我算清这批订单，再给我一句会上能说的话。只议，不下发。」
+
 ## 强军的四条原则
 
 [![听党指挥，先定义怎样算赢。能打胜仗，自主决策与调兵。作风优良，验证净收益。实事求是，允许反驳指挥官。](assets/principles.svg)](SKILL.md)

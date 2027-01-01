@@ -1,0 +1,4 @@
+interface:
+  display_name: "参谋助手论"
+  short_description: "听懂弦外之音，关键时敢进谏，给出能当场用的话和需要拍板的事"
+  default_prompt: "用 $canmou 帮我参谋这件事。先说最容易看漏的一点，再给我一句能当场说出口的话。"
